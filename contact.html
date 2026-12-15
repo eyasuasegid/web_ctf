@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — e-Sushrut HMIS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">e-Sushrut</span>
+      <span class="subtitle">Hospital Management Information System</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1>Contact Us</h1>
+    <p class="lead">
+      Have a question about e-Sushrut HMIS? Reach out using the details below, or send us a
+      message using the form.
+    </p>
+
+    <section class="contact-grid">
+      <div class="contact-card">
+        <h2>Email</h2>
+        <p>General inquiries: <strong>support@esushrut-hmis.example</strong></p>
+        <p>Security reports: <strong>security@esushrut-hmis.example</strong></p>
+        <p>Training: <strong>training@esushrut-hmis.example</strong></p>
+      </div>
+      <div class="contact-card">
+        <h2>Phone</h2>
+        <p>Main line: <strong>+91 11 2345 6789</strong></p>
+        <p>Support: <strong>+91 11 2345 6790</strong></p>
+        <p>Hours: Monday–Friday, 09:00–18:00 IST</p>
+      </div>
+      <div class="contact-card">
+        <h2>Office</h2>
+        <p>CDAC Campus</p>
+        <p>Sector 62, Noida</p>
+        <p>Uttar Pradesh 201309, India</p>
+      </div>
+      <div class="contact-card">
+        <h2>Departments</h2>
+        <p>Onboarding: <strong>onboarding@esushrut-hmis.example</strong></p>
+        <p>Billing: <strong>billing@esushrut-hmis.example</strong></p>
+        <p>Press: <strong>press@esushrut-hmis.example</strong></p>
+      </div>
+    </section>
+
+    <section class="contact-form-section">
+      <h2>Send a Message</h2>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Subject
+          <input type="text" name="subject" placeholder="How can we help?">
+        </label>
+        <label>
+          Message
+          <textarea id="messageField" name="message" rows="5" maxlength="500" placeholder="Write your message..." required></textarea>
+          <span id="charCount" class="char-count">0 / 500</span>
+        </label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>e-Sushrut HMIS</h4>
+        <p>Integrated Hospital Management Information System.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: support@esushrut-hmis.example</p>
+        <p>Phone: +91 11 2345 6789</p>
+        <p>Address: CDAC Campus, Noida, India</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="services.html">Services</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>e-Sushrut HMIS — demo application for educational purposes.</p>
+    </div>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

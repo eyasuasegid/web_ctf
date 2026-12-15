@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard — e-Sushrut HMIS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">e-Sushrut</span>
+      <span class="subtitle">Hospital Management Information System</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1>Patient Dashboard</h1>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span class="stat-num" id="totalPatients">1,284</span>
+        <span class="stat-label">Total Patients</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" id="todayAppointments">37</span>
+        <span class="stat-label">Today’s Appointments</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" id="pendingReports">12</span>
+        <span class="stat-label">Pending Reports</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Recent Patients</h2>
+      <table class="patient-table">
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Age</th><th>Status</th></tr>
+        </thead>
+        <tbody id="patientRows">
+          <tr><td>P-1001</td><td>A. Sharma</td><td>42</td><td>Admitted</td></tr>
+          <tr><td>P-1002</td><td>R. Iyer</td><td>35</td><td>Outpatient</td></tr>
+          <tr><td>P-1003</td><td>M. Khan</td><td>58</td><td>Discharged</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>e-Sushrut HMIS</h4>
+        <p>Integrated Hospital Management Information System.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: support@esushrut-hmis.example</p>
+        <p>Phone: +91 11 2345 6789</p>
+        <p>Address: CDAC Campus, Noida, India</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="services.html">Services</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>e-Sushrut HMIS — demo application for educational purposes.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

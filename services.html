@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — e-Sushrut HMIS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">e-Sushrut</span>
+      <span class="subtitle">Hospital Management Information System</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1>Our Services</h1>
+    <p class="lead">
+      e-Sushrut HMIS covers the full range of hospital operations. Each module is designed to work
+      independently or together, so you can adopt what you need and expand as your hospital grows.
+    </p>
+
+    <div class="filter-bar">
+      <input type="search" id="serviceSearch" placeholder="Search services..." aria-label="Search services">
+      <span id="serviceCount" class="filter-count"></span>
+    </div>
+    <p id="serviceEmpty" class="filter-empty" style="display:none;">No services match your search.</p>
+
+    <section class="service-grid">
+      <article class="service-card">
+        <h2>Patient Registration</h2>
+        <p>Capture patient demographics, contact information, insurance details, and visit history in a single screen.</p>
+        <ul>
+          <li>New patient registration</li>
+          <li>Duplicate detection</li>
+          <li>Photo and document upload</li>
+          <li>Family and guardian linking</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>Appointments</h2>
+        <p>Schedule appointments across departments, manage doctor availability, and send reminders.</p>
+        <ul>
+          <li>Calendar view per doctor</li>
+          <li>Conflict detection</li>
+          <li>Recurring appointments</li>
+          <li>Automated reminders</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>Outpatient Department (OPD)</h2>
+        <p>Manage OPD visits from check-in to consultation, including vitals, diagnosis, prescriptions, and referrals.</p>
+        <ul>
+          <li>Token queue management</li>
+          <li>Vitals recording</li>
+          <li>Consultation notes</li>
+          <li>Referral tracking</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>Inpatient Department (IPD)</h2>
+        <p>Admission, ward and bed assignment, nursing notes, daily rounds, and discharge summaries.</p>
+        <ul>
+          <li>Bed availability dashboard</li>
+          <li>Ward and room assignment</li>
+          <li>Nursing charts</li>
+          <li>Discharge summaries</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>Laboratory</h2>
+        <p>Order lab tests, track sample collection, record results, and publish reports to patient records.</p>
+        <ul>
+          <li>Test catalog management</li>
+          <li>Sample tracking</li>
+          <li>Result entry and validation</li>
+          <li>Report generation</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>Pharmacy</h2>
+        <p>Manage drug inventory, prescriptions, dispensing, and stock replenishment with alerts for low stock and expiry.</p>
+        <ul>
+          <li>Drug master</li>
+          <li>Prescription dispensing</li>
+          <li>Stock alerts</li>
+          <li>Supplier management</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>Billing &amp; Payments</h2>
+        <p>Generate invoices for services, track payments, handle insurance claims, and reconcile accounts.</p>
+        <ul>
+          <li>Invoice generation</li>
+          <li>Multiple payment methods</li>
+          <li>Insurance claims</li>
+          <li>Daily reconciliation</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>Reports &amp; Analytics</h2>
+        <p>Clinical, administrative, and financial reports with daily, weekly, and monthly summaries.</p>
+        <ul>
+          <li>Patient volume reports</li>
+          <li>Revenue summaries</li>
+          <li>Department performance</li>
+          <li>Custom date ranges</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h2>User &amp; Role Management</h2>
+        <p>Create user accounts, assign roles, and control access to modules and actions.</p>
+        <ul>
+          <li>Role templates</li>
+          <li>Granular permissions</li>
+          <li>Password policies</li>
+          <li>Audit logs</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>e-Sushrut HMIS</h4>
+        <p>Integrated Hospital Management Information System.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Email: support@esushrut-hmis.example</p>
+        <p>Phone: +91 11 2345 6789</p>
+        <p>Address: CDAC Campus, Noida, India</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="services.html">Services</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>e-Sushrut HMIS — demo application for educational purposes.</p>
+    </div>
+  </footer>
+
+  <script src="services.js"></script>
+</body>
+</html>
